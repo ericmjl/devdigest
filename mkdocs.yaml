@@ -16,6 +16,15 @@ theme:
 # We customize the navigation by hand to control the order
 # in which pages show up.
 
+nav:
+  - Home: index.md
+  - Getting Started: quickstart.md
+  - Configuration: configuration.md
+  - Templates: templates.md
+  - Query Examples: queries.md
+  - Troubleshooting: troubleshooting.md
+  - API Reference: api.md
+
 plugins:
   - search
   - mknotebooks:
